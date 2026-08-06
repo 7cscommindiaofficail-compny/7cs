@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Container */
+#wrapper {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar */
+#sidebar-wrapper {
+    min-width: 250px;
+    max-width: 250px;
+    transition: all 0.3s;
+}
+
+#sidebar-wrapper .sidebar-heading {
+    padding: 1rem;
+    font-size: 1.5rem;
+}
+
+#sidebar-wrapper .list-group-item {
+    border: none;
+}
+
+/* Page Content */
+#page-content-wrapper {
+    width: 100%;
+    padding-left: 0;
+}
+
+/* Toggle styles */
+#wrapper.toggled #sidebar-wrapper {
+    margin-left: -250px;
+}
+
+@media (max-width: 768px) {
+    #sidebar-wrapper {
+        margin-left: -250px;
+    }
+
+    #wrapper.toggled #sidebar-wrapper {
+        margin-left: 0;
+    }
+}
+#cke_notifications_area_newsletter
+{
+    display: none;
+}
+#logos
+{
+    width: 200px;
+}
+#logosss{
+    width: 200px;
+}

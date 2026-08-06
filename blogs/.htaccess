@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteBase /blogs/
+RewriteRule ^([a-zA-Z0-9-]+)/?$ index.php?slug=$1 [L,QSA]
